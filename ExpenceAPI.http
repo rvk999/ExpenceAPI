@@ -1,0 +1,6 @@
+@ExpenceAPI_HostAddress = http://localhost:5197
+
+GET {{ExpenceAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
